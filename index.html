@@ -99,6 +99,35 @@
     </div>
   </div>
 
+  <!-- BANNER DE INSTALAÇÃO PWA -->
+  <div class="install-banner" id="installBanner" hidden>
+    <div class="install-banner-inner">
+      <div class="install-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13M8 11l4 4 4-4"/><path d="M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2"/></svg>
+      </div>
+      <div class="install-text">
+        <strong>Adicionar à tela inicial</strong>
+        <span>Acesse a loja como um app, sem abrir o navegador.</span>
+      </div>
+      <button class="install-btn" id="installBtn">Instalar</button>
+      <button class="install-dismiss" id="installDismiss" aria-label="Fechar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Tutorial iOS (aparece ao clicar em Instalar no iPhone) -->
+    <div class="ios-guide" id="iosGuide" hidden>
+      <p class="ios-guide-title">Como instalar no iPhone</p>
+      <ol class="ios-guide-steps">
+        <li>Toque no botão <strong>compartilhar</strong> <span class="ios-icon">⬆</span> na barra do Safari</li>
+        <li>Role para baixo e toque em <strong>"Adicionar à Tela de Início"</strong></li>
+        <li>Confirme tocando em <strong>"Adicionar"</strong></li>
+      </ol>
+      <button class="ios-guide-close" id="iosGuideClose">Entendi</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
