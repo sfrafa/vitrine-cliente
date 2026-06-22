@@ -1,0 +1,22 @@
+{
+  "name": "Loja do Rafael",
+  "short_name": "Loja do Rafael",
+  "description": "Vitrine de produtos — fale direto pelo WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#25D366",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/25D366/ffffff?text=LJ",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/25D366/ffffff?text=LJ",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
