@@ -23,9 +23,9 @@ Abra o arquivo `app.js` e edite o bloco `CONFIG` no topo:
 
 ```js
 const CONFIG = {
-  whatsappNumber: "5511999998888", // número do cliente (só dígitos)
-  sellerName: "João",              // nome do vendedor
-  defaultMessage: "Olá, João! ...", // mensagem padrão de contato
+  whatsappNumber: "5513991029242", // número do cliente (só dígitos)
+  sellerName: "Rafael",              // nome do vendedor
+  defaultMessage: "Olá, Rafael! ...", // mensagem padrão de contato
 };
 ```
 
@@ -79,7 +79,7 @@ Esse link já funciona em Android e iPhone.
 
 ## 🌐 Domínio personalizado (opcional)
 
-Se o cliente quiser um endereço próprio (ex: `lojadojoao.com.br`):
+Se o cliente quiser um endereço próprio (ex: `lojadorafael.com.br`):
 
 1. Compre o domínio em https://registro.br (~R$ 40/ano para `.com.br`)
 2. No painel do Vercel, vá em Settings → Domains
